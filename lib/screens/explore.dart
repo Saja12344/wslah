@@ -261,7 +261,7 @@ class ArtistCard extends StatelessWidget {
                           ],
                         ),
                       ),
-                      ?trailing,
+                      if (trailing != null) trailing!,
                     ],
                   ),
                   const SizedBox(height: 14),
